@@ -34,16 +34,13 @@ Also to check at the same time (same data sheet, section 3.3): every supply
 must ramp monotonically at between 0.01 and 10 V/ms, and VCCAUX no faster
 than 30 mV/us.
 
-== USB host port, open after the 2026-12-29 check
+== USB host port
 
-* `usb0_dp` and `usb0_dn` on the IO sheet reach no FPGA ball yet.
-* The TPS2561's EN2 is driven only by pin 17 of the old USB3340 (U205).  When
-  that chip is removed, EN2 needs an FPGA pin and a pull-down so the port is
-  off until the FPGA is configured.
-* FAULT2 goes only to R217, 100k to 5V0.  If the FPGA is to see it, pull it
-  up to 3V3 instead.
-* U42 (USBLC6-2) pin 2 reaches its ground via through 1.3 mm of 0.127 mm
-  track; make it short and wide.
-* The VBUS run from U203 through C221 to J203 pin 1 is not routed.
-* Remove the rest of the old PHY's parts with it (X201, R225, C224, the bias
-  resistor).
+Checked five times on 2026-12-29; as saved at 14:35 nothing is open on the
+board.  Balls: `usb0_dp` L2, `usb0_dn` L1, `usb0_vbus_fault` L3,
+`usb0_vbus_en` L4 (pull-down R7).
+
+One thing to carry into the pin file rather than the board:
+`usb0_vbus_fault` has no resistor, by intent.  The TPS2561's fault output is
+open drain, so the FPGA pin must have its internal pull-up turned on
+(`PULLMODE=UP`).  Without it the pin reads a fault all the time.
