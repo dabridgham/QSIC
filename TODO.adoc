@@ -4,35 +4,29 @@ Started 2026-12-29.  Strike items out as they are done.
 
 == Power-up order of the supplies
 
-Not done.  First raised 2026-12-26.
+Done 2026-12-29 (board saved 14:49).  First raised 2026-12-26.
 
 The rule, from the ECP5 family data sheet (FPGA-DS-02012-3.4, section 3.5,
 "Power up Sequence"): when the FPGA loads itself from SPI flash, the supply
 of the configuration bank (VCCIO8, our 3V3) must be above the flash chip's
 input-high level before at least one of the core supply (VCC, our 1V1) and
 the auxiliary supply (VCCAUX, our 2V5) reaches its power-on-reset level.
-Those levels are 0.90 to 1.00 V for VCC and 2.00 to 2.20 V for VCCAUX
-(table 3.4).  If that order can't be met, PROGRAMN or INITN has to be held
-low until 3V3 is up.
+Section 3.6 adds that 3V3 should not stand for long ahead of 1V1: until the
+core is at its power-on level, the two pins of each A/B and C/D pair on the
+left and right banks are joined by a low impedance.
 
-As drawn on 2026-12-29:
+As drawn now: U301 (3V3) and U304 (1V1) are enabled from 5V0 and start
+together.  U302 (2V5) is enabled by U301's power-good output, pulled up to
+3V3 by R304 (100k), so 2V5 starts only once 3V3 is above about 95%.  The
+other two power-good outputs are left open.
 
-* U301 (3V3), U302 (2V5) and U304 (1V1) are all TPS82085.
-* Pin 1 (enable) of all three is tied straight to 5V0, so all three start
-  together and nothing sets the order.
-* Pin 2 (power good) of each goes only to a 499k pull-up to its own output
-  (R301, R304, R310) and to nothing else.
+From the TPS82085 data sheet (SLVSCN4D), for whoever changes this later: the
+enable is high above 1.0 V and has a 400k pull-down of its own while low, so
+the pull-up must be well under 400k; power good is open drain, sinks up to
+1 mA, and may be pulled up to anything under 6 V; soft start is 0.8 ms
+typical and monotonic.
 
-Likely fix: let the 3V3 regulator's power-good output drive the enable of the
-2V5 regulator, the 1V1 regulator, or both, in place of the tie to 5V0.  Only
-one of the two has to wait for 3V3.  To check in the TPS82085 data sheet
-before drawing it: the enable threshold, that power good is open drain and
-what it may be pulled up to, and what the enable does while its pull-up rail
-is still at 0 V.
-
-Also to check at the same time (same data sheet, section 3.3): every supply
-must ramp monotonically at between 0.01 and 10 V/ms, and VCCAUX no faster
-than 30 mV/us.
+Not yet seen on hardware: worth a look with a scope at first power-up.
 
 == USB host port
 
