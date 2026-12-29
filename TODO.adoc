@@ -1,0 +1,49 @@
+= To fix before the ECP5 board goes to fabrication
+
+Started 2026-12-29.  Strike items out as they are done.
+
+== Power-up order of the supplies
+
+Not done.  First raised 2026-12-26.
+
+The rule, from the ECP5 family data sheet (FPGA-DS-02012-3.4, section 3.5,
+"Power up Sequence"): when the FPGA loads itself from SPI flash, the supply
+of the configuration bank (VCCIO8, our 3V3) must be above the flash chip's
+input-high level before at least one of the core supply (VCC, our 1V1) and
+the auxiliary supply (VCCAUX, our 2V5) reaches its power-on-reset level.
+Those levels are 0.90 to 1.00 V for VCC and 2.00 to 2.20 V for VCCAUX
+(table 3.4).  If that order can't be met, PROGRAMN or INITN has to be held
+low until 3V3 is up.
+
+As drawn on 2026-12-29:
+
+* U301 (3V3), U302 (2V5) and U304 (1V1) are all TPS82085.
+* Pin 1 (enable) of all three is tied straight to 5V0, so all three start
+  together and nothing sets the order.
+* Pin 2 (power good) of each goes only to a 499k pull-up to its own output
+  (R301, R304, R310) and to nothing else.
+
+Likely fix: let the 3V3 regulator's power-good output drive the enable of the
+2V5 regulator, the 1V1 regulator, or both, in place of the tie to 5V0.  Only
+one of the two has to wait for 3V3.  To check in the TPS82085 data sheet
+before drawing it: the enable threshold, that power good is open drain and
+what it may be pulled up to, and what the enable does while its pull-up rail
+is still at 0 V.
+
+Also to check at the same time (same data sheet, section 3.3): every supply
+must ramp monotonically at between 0.01 and 10 V/ms, and VCCAUX no faster
+than 30 mV/us.
+
+== USB host port, open after the 2026-12-29 check
+
+* `usb0_dp` and `usb0_dn` on the IO sheet reach no FPGA ball yet.
+* The TPS2561's EN2 is driven only by pin 17 of the old USB3340 (U205).  When
+  that chip is removed, EN2 needs an FPGA pin and a pull-down so the port is
+  off until the FPGA is configured.
+* FAULT2 goes only to R217, 100k to 5V0.  If the FPGA is to see it, pull it
+  up to 3V3 instead.
+* U42 (USBLC6-2) pin 2 reaches its ground via through 1.3 mm of 0.127 mm
+  track; make it short and wide.
+* The VBUS run from U203 through C221 to J203 pin 1 is not routed.
+* Remove the rest of the old PHY's parts with it (X201, R225, C224, the bias
+  resistor).
