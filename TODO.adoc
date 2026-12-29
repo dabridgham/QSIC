@@ -38,3 +38,34 @@ One thing to carry into the pin file rather than the board:
 `usb0_vbus_fault` has no resistor, by intent.  The TPS2561's fault output is
 open drain, so the FPGA pin must have its internal pull-up turned on
 (`PULLMODE=UP`).  Without it the pin reads a fault all the time.
+
+== USB C programming port (J1), as saved 16:56 on 2026-12-29
+
+J1 is the Korean Hroparts TYPE-C-31-M-12 (LCSC C165948), with its front
+face 0.15 mm inside the board edge.  VBUS is not used: the FT2232 is powered
+from the board and is not held in reset when no cable is in.  The four VBUS
+pins are joined as the net `usbc_vbus`, which cleared the shorts the design
+rule check used to report there.
+
+* The two VBUS solder tails (top and bottom of the pad row) have no track
+  between them, so the check lists `usbc_vbus` as unrouted.  Nothing depends
+  on it electrically.  Either join them (two vias and a short track on the
+  back) or leave it and expect that one line in the report.
+* D- at J1 loops round the end of pad A6 on the front, under the connector
+  body.  Check the connector's drawing for a keep-out there.
+
+== Board stack-up
+
+* The board file still has KiCad's default stack-up (every dielectric
+  0.274 mm).  Put in the fabricator's real six-layer stack-up, then set the
+  width and gap of the USB C pair (FT2232 to J1, 480 Mbit/s) for 90 ohms.
+  At 16 mm the pair is forgiving, but it is 0.254 mm wide now.
+
+== SD card clocks
+
+One thing to carry into the pin file rather than the board: `sd0_clk` and
+`sd1_clk` have no series resistor, and `sd1_clk` is an 84 mm run.  A
+resistor only damps the line when it sits at the FPGA end, and there is no
+room for one there, so the damping comes from the output itself: give both
+clocks a low drive strength and a slow slew rate in the pin file.  Look at
+the clock at the card with a scope at first power-up.
