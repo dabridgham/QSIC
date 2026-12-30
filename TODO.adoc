@@ -2,6 +2,30 @@
 
 Started 2026-12-29.  Strike items out as they are done.
 
+== The 5 V plane is in two pieces
+
+Found 2026-12-30 (board saved 15:04); the design rule check has listed it as
+one unconnected item on `5V0` since at least 2026-12-29.
+
+On the power layer the 5 V area on the right (x from 184 mm, fed by the bus
+fingers J401 and J402) and the 5 V area along the bottom (x from 50 to
+174 mm, y from 140 mm) do not touch, and no track joins them on any other
+layer.  The bottom one feeds the three regulators (U301, U302, U304) and the
+USB power switch (U203), so as drawn nothing on the board but the bus
+drivers would get power.  The 3V3 strip for the receive buffers at x = 181
+is what lies between them.
+
+Join them: either let the 5 V area run through under the 3V3 strip along the
+bottom edge of the board, or bridge the gap on the front or back with a wide
+track and a few vias at each end.  It carries all the board's current, so
+make it generous (3 mm or more).
+
+== Leftover label at ball E5
+
+The top sheet still has a label `LED_5` on FPGA ball E5, from when there
+were eight LEDs.  It makes a one-pad net and does no harm; remove it when
+passing.
+
 == Power-up order of the supplies
 
 Done 2026-12-29 (board saved 14:49).  First raised 2026-12-26.
@@ -93,6 +117,14 @@ As routed in the 08:58 save on 2026-12-30:
 * `clk_osc`, the USB pairs, RDOUT and RIAKI are on the front.
 * `sd0_det` runs 36 mm directly over TDI.  It is a static line; debounce it
   in the logic.
+
+Added in the 15:04 save on 2026-12-30: the serial port, the four switches,
+the four LEDs and the indicator panel lines.  TXD and RXD run side by side
+on the front for 62 mm at the minimum gap (0.127 mm); the front is 0.1 mm
+from its plane and the lines are slow, so that is acceptable, but open it up
+if room turns up.  None of the new inner-layer tracks runs over or under a
+clock or a strobe, and the nearest thing to `clk_osc` is `ip_latch`, beside
+it for 2 mm at 0.3 mm.
 
 Still to do: put this build into the board file, then set the width and gap
 of the USB C pair (FT2232 to J1, 480 Mbit/s) for 90 ohms.  At 16 mm the pair
