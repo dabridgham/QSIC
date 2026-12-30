@@ -2,23 +2,17 @@
 
 Started 2026-12-29.  Strike items out as they are done.
 
-== The 5 V plane is in two pieces
+== The 5 V plane was in two pieces
 
-Found 2026-12-30 (board saved 15:04); the design rule check has listed it as
-one unconnected item on `5V0` since at least 2026-12-29.
+Done 2026-12-30 (board saved 15:26).  Found earlier the same day: the 5 V
+area fed by the bus fingers and the one that feeds the three regulators and
+the USB power switch did not touch.
 
-On the power layer the 5 V area on the right (x from 184 mm, fed by the bus
-fingers J401 and J402) and the 5 V area along the bottom (x from 50 to
-174 mm, y from 140 mm) do not touch, and no track joins them on any other
-layer.  The bottom one feeds the three regulators (U301, U302, U304) and the
-USB power switch (U203), so as drawn nothing on the board but the bus
-drivers would get power.  The 3V3 strip for the receive buffers at x = 181
-is what lies between them.
-
-Join them: either let the 5 V area run through under the 3V3 strip along the
-bottom edge of the board, or bridge the gap on the front or back with a wide
-track and a few vias at each end.  It carries all the board's current, so
-make it generous (3 mm or more).
+As drawn now, the regulators' area runs on to the right along the bottom of
+the board, 8 mm wide (y from 149 to 157 mm), and meets the bus side's area
+along that whole width at x = 184.  U13 and its capacitor C492, which sit
+over the new 5 V copper, get their 3V3 by a track on the back from U14's
+via.
 
 == Leftover label at ball E5
 
