@@ -14,12 +14,6 @@ along that whole width at x = 184.  U13 and its capacitor C492, which sit
 over the new 5 V copper, get their 3V3 by a track on the back from U14's
 via.
 
-== Leftover label at ball E5
-
-The top sheet still has a label `LED_5` on FPGA ball E5, from when there
-were eight LEDs.  It makes a one-pad net and does no harm; remove it when
-passing.
-
 == Power-up order of the supplies
 
 Done 2026-12-29 (board saved 14:49).  First raised 2026-12-26.
@@ -69,8 +63,12 @@ rule check used to report there.
   between them, so the check lists `usbc_vbus` as unrouted.  Nothing depends
   on it electrically.  Either join them (two vias and a short track on the
   back) or leave it and expect that one line in the report.
-* D- at J1 loops round the end of pad A6 on the front, under the connector
-  body.  Check the connector's drawing for a keep-out there.
+* D- at J1 loops round the end of pad A6 on the front, 0.85 mm under the
+  rear of the connector body.  The data sheet shows no keep-out there
+  (looked up 2026-12-30), and a filled silkscreen patch now covers the loop
+  as a second insulating layer (board saved 15:54).  When the connectors
+  arrive, look at the underside over that spot, and on the first board
+  check with a meter that D- is not shorted to the shell.
 
 == Board stack-up
 
@@ -120,10 +118,17 @@ if room turns up.  None of the new inner-layer tracks runs over or under a
 clock or a strobe, and the nearest thing to `clk_osc` is `ip_latch`, beside
 it for 2 mm at 0.3 mm.
 
-Still to do: put this build into the board file, then set the width and gap
-of the USB C pair (FT2232 to J1, 480 Mbit/s) for 90 ohms.  At 16 mm the pair
-is forgiving, but it is 0.254 mm wide now.  Look again at the clocks and
-strobes above when the rest of the QBUS and the SDRAM are routed.
+The build is in the board file (seen 2026-12-30).
+
+The USB C pair (FT2232 to J1, 480 Mbit/s) was rerouted for 90 ohms in the
+15:46 save on 2026-12-30: tracks 0.15 mm wide with a 0.15 mm gap on the
+front, over 0.099 mm of prepreg, for 13.6 mm of its 15 mm, with a net class
+`USB` holding those figures.  That is 89 ohms by a field calculation made
+the same day, with solder mask.  The figure is not from JLCPCB's own
+calculator; compare with it before ordering.
+
+Look again at the clocks and strobes above when the rest of the QBUS and the
+SDRAM are routed.
 
 == SD card clocks
 
