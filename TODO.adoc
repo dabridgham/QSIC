@@ -56,10 +56,48 @@ rule check used to report there.
 
 == Board stack-up
 
-* The board file still has KiCad's default stack-up (every dielectric
-  0.274 mm).  Put in the fabricator's real six-layer stack-up, then set the
-  width and gap of the USB C pair (FT2232 to J1, 480 Mbit/s) for 90 ohms.
-  At 16 mm the pair is forgiving, but it is 0.254 mm wide now.
+Decided 2026-12-30: stay with JLCPCB's default six-layer build,
+JLC06161H-3313.  Figures from JLCPCB's impedance page, read the same day,
+dielectric thickness in mm:
+
+[cols="2,1,1,1,1,1"]
+|===
+|Build |L1-L2 |L2-L3 |L3-L4 |L4-L5 |L5-L6
+
+|JLC06161H-3313 (the default) |0.099 |0.55 |0.109 |0.55 |0.099
+|===
+
+The board's layer order is signal, ground, signal, signal, power, signal.
+With this build the front and back sit 0.1 mm from a plane, which is good.
+The two inner signal layers sit 0.55 mm from their planes and only 0.11 mm
+from each other, so tracks there couple strongly to their neighbours and to
+whatever runs directly above or below on the other inner layer.
+
+Rules that follow for the routing still to do:
+
+* Put clocks, and bus strobes that clock flops, on the front or back where
+  that is easy.
+* On the inner layers, do not run one of those directly over or under
+  another track for any distance, and give it 0.25 mm or more to its
+  neighbours.
+
+As routed in the 08:58 save on 2026-12-30:
+
+* `sdram_clk`: 40 mm on the first inner layer, nothing beside it, 11 mm
+  directly over `sdram_cke` (which does not move in normal running).  Fine.
+* `sd1_clk`: 70 mm inner, 0.26 mm or more to its neighbours, nothing over or
+  under.  `sd0_clk` is all on the front.
+* TCK: 77 mm inner, 0.27 mm to TMS and TDI, nothing over or under.
+* RSYNC and RDIN: about 60 mm inner each, beside each other for 8 mm at
+  0.25 mm, nothing over or under.  RDMGI: 43 mm inner, clear.
+* `clk_osc`, the USB pairs, RDOUT and RIAKI are on the front.
+* `sd0_det` runs 36 mm directly over TDI.  It is a static line; debounce it
+  in the logic.
+
+Still to do: put this build into the board file, then set the width and gap
+of the USB C pair (FT2232 to J1, 480 Mbit/s) for 90 ohms.  At 16 mm the pair
+is forgiving, but it is 0.254 mm wide now.  Look again at the clocks and
+strobes above when the rest of the QBUS and the SDRAM are routed.
 
 == SD card clocks
 
