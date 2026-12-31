@@ -16117,7 +16117,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B104KO5NNNC"
 			(at 208.28 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -16128,8 +16128,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C1525"
 			(at 208.28 53.34 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16274,7 +16275,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MT48LC16M16A2TG"
+		(property "Value" "W9825G6KH-6"
 			(at 50.4033 252.73 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16309,6 +16310,28 @@
 			)
 		)
 		(property "Description" "256M – (16M x 16 bit) Synchronous DRAM (SDRAM), TSOP-II-54"
+			(at 48.26 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C62246"
+			(at 48.26 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "W9825G6KH-6"
 			(at 48.26 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -16800,6 +16823,17 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C97521"
+			(at 212.09 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "c297ff32-04e7-4112-a91b-1bdd46245416")
 		)
@@ -16989,7 +17023,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "0402WGF1002TCE"
 			(at 259.08 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -17000,8 +17034,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C25744"
 			(at 259.08 52.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17123,7 +17158,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "0402WGF4701TCE"
 			(at 217.17 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -17134,8 +17169,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C25900"
 			(at 217.17 104.14 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19848,7 +19884,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "0402WGF1001TCE"
 			(at 233.68 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -19859,8 +19895,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C11702"
 			(at 233.68 52.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20060,7 +20097,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05A106MQ5NUNC"
 			(at 53.34 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -20071,8 +20108,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C15525"
 			(at 53.34 170.18 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20273,7 +20311,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05A106MQ5NUNC"
 			(at 226.06 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -20284,8 +20322,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C15525"
 			(at 226.06 156.21 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20405,7 +20444,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "0402WGF220JTCE"
 			(at 273.05 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -20416,8 +20455,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C25092"
 			(at 273.05 64.77 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -21835,7 +21875,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05A106MQ5NUNC"
 			(at 149.86 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -21846,8 +21886,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C15525"
 			(at 149.86 156.21 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23264,7 +23305,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "0402WGF4701TCE"
 			(at 234.95 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -23275,8 +23316,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C25900"
 			(at 234.95 104.14 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23552,7 +23594,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05A106MQ5NUNC"
 			(at 52.07 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -23563,8 +23605,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C15525"
 			(at 52.07 82.55 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23686,7 +23729,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05A106MQ5NUNC"
 			(at 69.85 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -23697,8 +23740,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C15525"
 			(at 69.85 170.18 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23820,7 +23864,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05A106MQ5NUNC"
 			(at 298.45 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -23831,8 +23875,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C15525"
 			(at 298.45 154.94 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -23953,7 +23998,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "0402WGF1001TCE"
 			(at 193.04 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -23964,8 +24009,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C11702"
 			(at 193.04 104.14 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24185,7 +24231,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "MT48LC16M16A2TG"
+		(property "Value" "W9825G6KH-6"
 			(at 59.69 157.988 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24220,6 +24266,28 @@
 			)
 		)
 		(property "Description" "256M – (16M x 16 bit) Synchronous DRAM (SDRAM), TSOP-II-54"
+			(at 48.26 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C62246"
+			(at 48.26 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "W9825G6KH-6"
 			(at 48.26 127 0)
 			(hide yes)
 			(show_name no)
@@ -24479,7 +24547,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05A106MQ5NUNC"
 			(at 63.5 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -24490,8 +24558,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C15525"
 			(at 63.5 170.18 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -24614,7 +24683,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05A106MQ5NUNC"
 			(at 248.92 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -24625,8 +24694,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C15525"
 			(at 248.92 154.94 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -25964,7 +26034,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "0402WGF1002TCE"
 			(at 250.19 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -25975,8 +26045,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C25744"
 			(at 250.19 52.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26097,7 +26168,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "0402WGF4701TCE"
 			(at 284.48 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -26108,8 +26179,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C25900"
 			(at 284.48 111.76 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -26231,7 +26303,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05A106MQ5NUNC"
 			(at 71.12 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -26242,8 +26314,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C15525"
 			(at 71.12 82.55 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27791,7 +27864,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap 10nF 0603"
+		(property "Description" ""
 			(at 331.47 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -27813,7 +27886,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B103KB8NNNC"
+		(property "MPN" "CL05B104KO5NNNC"
 			(at 331.47 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -27824,8 +27897,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C1525"
 			(at 331.47 88.9 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -27947,7 +28021,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05A106MQ5NUNC"
 			(at 64.77 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -27958,8 +28032,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C15525"
 			(at 64.77 82.55 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28245,7 +28320,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05A106MQ5NUNC"
 			(at 330.2 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -28256,8 +28331,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C15525"
 			(at 330.2 154.94 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28380,7 +28456,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05A106MQ5NUNC"
 			(at 187.96 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -28391,8 +28467,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C15525"
 			(at 187.96 156.21 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28515,7 +28592,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B103KB5NNNC"
 			(at 234.95 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -28526,8 +28603,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C15195"
 			(at 234.95 125.73 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -29866,7 +29944,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "0402WGF1002TCE"
 			(at 242.57 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -29877,8 +29955,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C25744"
 			(at 242.57 52.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31373,7 +31452,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "0402WGF4701TCE"
 			(at 208.28 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -31384,8 +31463,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C25900"
 			(at 208.28 104.14 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31507,7 +31587,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05A106MQ5NUNC"
 			(at 58.42 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -31518,8 +31598,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C15525"
 			(at 58.42 170.18 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31795,7 +31876,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "0402WGF4701TCE"
 			(at 224.79 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -31806,8 +31887,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C25900"
 			(at 224.79 52.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -31929,7 +32011,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "0402WGF4701TCE"
 			(at 226.06 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -31940,8 +32022,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C25900"
 			(at 226.06 104.14 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32064,7 +32147,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05A106MQ5NUNC"
 			(at 120.65 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -32075,8 +32158,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C15525"
 			(at 120.65 156.21 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32198,7 +32282,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "0402WGF1002TCE"
 			(at 267.97 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -32209,8 +32293,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C25744"
 			(at 267.97 52.07 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -32409,7 +32494,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05A106MQ5NUNC"
 			(at 58.42 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -32420,8 +32505,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C15525"
 			(at 58.42 82.55 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

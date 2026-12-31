@@ -13301,7 +13301,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "0603WAF3300T5E"
 			(at 214.63 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -13312,8 +13312,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C23138"
 			(at 214.63 22.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13443,7 +13444,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07680RL"
+		(property "MPN" "0603WAF6800T5E"
 			(at 214.63 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -13454,8 +13455,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C23228"
 			(at 214.63 33.02 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13662,7 +13664,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07680RL"
+		(property "MPN" "0603WAF6800T5E"
 			(at 233.68 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -13673,8 +13675,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C23228"
 			(at 233.68 33.02 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13804,7 +13807,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "0603WAF3300T5E"
 			(at 233.68 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -13815,8 +13818,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C23138"
 			(at 233.68 22.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13946,7 +13950,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "0603WAF3300T5E"
 			(at 240.03 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -13957,8 +13961,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C23138"
 			(at 240.03 22.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14653,7 +14658,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "0603WAF3300T5E"
 			(at 209.55 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -14664,8 +14669,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C23138"
 			(at 209.55 22.86 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14795,7 +14801,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07680RL"
+		(property "MPN" "0603WAF6800T5E"
 			(at 209.55 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -14806,8 +14812,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C23228"
 			(at 209.55 33.02 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15081,7 +15088,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B104KO5NNNC"
 			(at 186.69 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -15092,8 +15099,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C1525"
 			(at 186.69 176.53 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15214,7 +15222,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B104KO5NNNC"
 			(at 195.58 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -15225,8 +15233,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C1525"
 			(at 195.58 176.53 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15347,7 +15356,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B104KO5NNNC"
 			(at 203.2 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -15358,8 +15367,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C1525"
 			(at 203.2 176.53 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15480,7 +15490,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B104KO5NNNC"
 			(at 212.09 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -15491,8 +15501,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C1525"
 			(at 212.09 176.53 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15613,7 +15624,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B104KO5NNNC"
 			(at 219.71 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -15624,8 +15635,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C1525"
 			(at 219.71 176.53 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15746,7 +15758,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B104KO5NNNC"
 			(at 228.6 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -15757,8 +15769,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C1525"
 			(at 228.6 176.53 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15879,7 +15892,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B104KO5NNNC"
 			(at 261.62 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -15890,8 +15903,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C1525"
 			(at 261.62 176.53 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18939,7 +18953,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07680RL"
+		(property "MPN" "0603WAF6800T5E"
 			(at 240.03 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -18950,8 +18964,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C23228"
 			(at 240.03 33.02 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19303,7 +19318,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B104KO5NNNC"
 			(at 236.22 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -19314,8 +19329,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C1525"
 			(at 236.22 176.53 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19436,7 +19452,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B104KO5NNNC"
 			(at 245.11 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -19447,8 +19463,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C1525"
 			(at 245.11 176.53 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19569,7 +19586,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B104KO5NNNC"
 			(at 252.73 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -19580,8 +19597,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C1525"
 			(at 252.73 176.53 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19702,7 +19720,7 @@
 				)
 			)
 		)
-		(property "MPN" ""
+		(property "MPN" "CL05B104KO5NNNC"
 			(at 269.24 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -19713,8 +19731,9 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" ""
+		(property "JLCPCB Part" "C1525"
 			(at 269.24 176.53 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -20127,7 +20146,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 49.53 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 49.53 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 49.53 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -20296,7 +20337,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 116.84 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 116.84 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 116.84 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -20465,7 +20528,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 394.97 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 394.97 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 394.97 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -20556,7 +20641,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 49.53 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 49.53 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 49.53 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -20647,7 +20754,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 49.53 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 49.53 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 49.53 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -20738,7 +20867,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 116.84 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 116.84 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 116.84 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -20829,7 +20980,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 49.53 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 49.53 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 49.53 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -20920,7 +21093,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 394.97 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 394.97 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 394.97 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -21012,7 +21207,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 49.53 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 49.53 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 49.53 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -21103,7 +21320,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 49.53 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 49.53 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 49.53 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -21194,7 +21433,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 394.97 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 394.97 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 394.97 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -21285,7 +21546,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 116.84 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 116.84 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 116.84 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -21376,7 +21659,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 394.97 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 394.97 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 394.97 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -21467,7 +21772,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 49.53 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 49.53 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 49.53 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -21558,7 +21885,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 49.53 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 49.53 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 49.53 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -21649,7 +21998,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 49.53 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 49.53 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 49.53 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -21740,7 +22111,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 394.97 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 394.97 205.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 394.97 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -21831,7 +22224,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 327.66 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 327.66 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 327.66 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -21922,7 +22337,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 116.84 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 116.84 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 116.84 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -22013,7 +22450,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 116.84 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 116.84 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 116.84 116.84 0)
 			(hide yes)
 			(show_name no)
@@ -22104,7 +22563,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 327.66 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 327.66 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 327.66 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -22195,7 +22676,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 394.97 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 394.97 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 394.97 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -22286,7 +22789,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 394.97 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 394.97 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 394.97 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -22377,7 +22902,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 327.66 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 327.66 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 327.66 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -22468,7 +23015,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 116.84 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 116.84 200.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 116.84 200.66 0)
 			(hide yes)
 			(show_name no)
@@ -22559,7 +23128,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 116.84 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 116.84 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 116.84 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -22650,7 +23241,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 49.53 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 49.53 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 49.53 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -22741,7 +23354,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 327.66 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 327.66 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 327.66 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -22832,7 +23467,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 49.53 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 49.53 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 49.53 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -22923,7 +23580,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 116.84 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 116.84 191.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 116.84 191.77 0)
 			(hide yes)
 			(show_name no)
@@ -23014,7 +23693,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 116.84 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 116.84 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 116.84 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -23105,7 +23806,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 116.84 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 116.84 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 116.84 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -23196,7 +23919,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 327.66 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 327.66 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 327.66 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -23287,7 +24032,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 394.97 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 394.97 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 394.97 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -23378,7 +24145,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 116.84 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 116.84 125.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 116.84 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -23469,7 +24258,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 49.53 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 49.53 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 49.53 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -23560,7 +24371,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 49.53 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 49.53 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 49.53 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -23651,7 +24484,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 116.84 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 116.84 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 116.84 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -23742,7 +24597,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 327.66 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 327.66 198.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 327.66 198.12 0)
 			(hide yes)
 			(show_name no)
@@ -23833,7 +24710,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 327.66 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 327.66 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 327.66 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -23924,7 +24823,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 116.84 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 116.84 177.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 116.84 177.8 0)
 			(hide yes)
 			(show_name no)
@@ -24015,7 +24936,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 116.84 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 116.84 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 116.84 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -24106,7 +25049,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 394.97 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 394.97 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 394.97 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -24197,7 +25162,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 116.84 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 116.84 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 116.84 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -24288,7 +25275,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 49.53 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 49.53 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 49.53 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -24379,7 +25388,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 327.66 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 327.66 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 327.66 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -24470,7 +25501,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 116.84 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 116.84 24.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 116.84 24.13 0)
 			(hide yes)
 			(show_name no)
@@ -24561,7 +25614,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 116.84 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 116.84 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 116.84 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -24652,7 +25727,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 116.84 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 116.84 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 116.84 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -24757,6 +25854,28 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C7171"
+			(at 250.19 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TAJA106K016RNJ"
+			(at 250.19 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "cbecd760-7606-44e6-a291-bd9f544173ad")
 		)
@@ -24825,7 +25944,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 394.97 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 394.97 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 394.97 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -24916,7 +26057,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 116.84 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 116.84 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 116.84 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -25007,7 +26170,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 49.53 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 49.53 241.3 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 49.53 241.3 0)
 			(hide yes)
 			(show_name no)
@@ -25098,7 +26283,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 49.53 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 49.53 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 49.53 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -25189,7 +26396,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 116.84 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 116.84 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 116.84 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -25280,7 +26509,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 116.84 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 116.84 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 116.84 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -25371,7 +26622,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 49.53 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 49.53 232.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 49.53 232.41 0)
 			(hide yes)
 			(show_name no)
@@ -25462,7 +26735,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 49.53 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 49.53 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 49.53 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -25553,7 +26848,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 116.84 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 116.84 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 116.84 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -25644,7 +26961,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 327.66 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 327.66 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 327.66 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -25749,6 +27088,28 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C7171"
+			(at 254 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TAJA106K016RNJ"
+			(at 254 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "f3c1b4e4-7f92-4e14-b04d-d77e8d461e2f")
 		)
@@ -25817,7 +27178,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 394.97 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 394.97 57.15 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 394.97 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -25908,7 +27291,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 49.53 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 49.53 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 49.53 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -26013,6 +27418,28 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C7171"
+			(at 250.19 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TAJA106K016RNJ"
+			(at 250.19 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "611ae6c7-007d-489d-a809-e3b9203a3582")
 		)
@@ -26081,7 +27508,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 394.97 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 394.97 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 394.97 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -26172,7 +27621,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 327.66 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 327.66 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 327.66 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -26263,7 +27734,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 327.66 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 327.66 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 327.66 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -26354,7 +27847,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 394.97 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 394.97 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 394.97 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -26445,7 +27960,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 327.66 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 327.66 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 327.66 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -26536,7 +28073,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 49.53 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 49.53 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 49.53 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -26627,7 +28186,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 49.53 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 49.53 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 49.53 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -26718,7 +28299,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 49.53 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 49.53 209.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 49.53 209.55 0)
 			(hide yes)
 			(show_name no)
@@ -26809,7 +28412,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 394.97 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 394.97 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 394.97 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -26900,7 +28525,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 394.97 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 394.97 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 394.97 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -26991,7 +28638,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 327.66 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 327.66 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 327.66 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -27158,7 +28827,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 394.97 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 394.97 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 394.97 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -27249,7 +28940,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 49.53 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 49.53 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 49.53 259.08 0)
 			(hide yes)
 			(show_name no)
@@ -27340,7 +29053,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 49.53 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 49.53 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 49.53 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -27431,7 +29166,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 327.66 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 327.66 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 327.66 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -27522,7 +29279,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 394.97 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 394.97 153.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 394.97 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -27691,7 +29470,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 327.66 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 327.66 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 327.66 189.23 0)
 			(hide yes)
 			(show_name no)
@@ -27782,7 +29583,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 394.97 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 394.97 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 394.97 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -27887,6 +29710,28 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C7171"
+			(at 205.74 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TAJA106K016RNJ"
+			(at 205.74 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0ab347da-bc5f-49ed-a2f6-4b8e41a5b6da")
 		)
@@ -27955,7 +29800,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 116.84 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 116.84 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 116.84 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -28046,7 +29913,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 327.66 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C458804"
+			(at 327.66 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "74HCT2G34GW,125"
 			(at 327.66 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -28137,7 +30026,29 @@
 				)
 			)
 		)
-		(property "Description" "Dual NOT Gate, Low-Voltage CMOS"
+		(property "Description" ""
+			(at 116.84 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C14461"
+			(at 116.84 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "SN74LVC2G34DCKR"
 			(at 116.84 50.8 0)
 			(hide yes)
 			(show_name no)

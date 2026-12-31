@@ -671,7 +671,7 @@
           "group_by": false,
           "label": "Datasheet",
           "name": "Datasheet",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -719,7 +719,7 @@
           "group_by": false,
           "label": "manf#",
           "name": "manf#",
-          "show": true
+          "show": false
         },
         {
           "group_by": false,
@@ -848,7 +848,7 @@
         "uuid": "c346b00c-b5e0-4939-beb4-7f48172ef334"
       }
     ],
-    "used_designators": "#PWR111-136,#PWR210,#PWR222,#PWR240-244,C107-112,C229-230,C311-320,C468,C497-498,C501-511,C518,C520-531,J1,R1-7,R103,R107-118,R216,R304,U1,U31,U37,U39,U42,X202",
+    "used_designators": "#PWR111-136,#PWR210,#PWR222-223,#PWR230,#PWR240-244,C107-112,C229-230,C311-320,C468,C497-498,C501-511,C518,C520-531,J1,R1-7,R103,R107-118,R216,R304,U1,U31,U37,U39,U42,X202",
     "variants": []
   },
   "sheets": [
