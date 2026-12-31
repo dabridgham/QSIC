@@ -59,10 +59,9 @@ from the board and is not held in reset when no cable is in.  The four VBUS
 pins are joined as the net `usbc_vbus`, which cleared the shorts the design
 rule check used to report there.
 
-* The two VBUS solder tails (top and bottom of the pad row) have no track
-  between them, so the check lists `usbc_vbus` as unrouted.  Nothing depends
-  on it electrically.  Either join them (two vias and a short track on the
-  back) or leave it and expect that one line in the report.
+* The two VBUS solder tails (top and bottom of the pad row) are joined by
+  two vias and a track on the back (board saved 16:02 on 2026-12-30), so
+  the check no longer lists `usbc_vbus` as unrouted.
 * D- at J1 loops round the end of pad A6 on the front, 0.85 mm under the
   rear of the connector body.  The data sheet shows no keep-out there
   (looked up 2026-12-30), and a filled silkscreen patch now covers the loop
@@ -104,8 +103,10 @@ As routed in the 08:58 save on 2026-12-30:
 * `sd1_clk`: 70 mm inner, 0.26 mm or more to its neighbours, nothing over or
   under.  `sd0_clk` is all on the front.
 * TCK: 77 mm inner, 0.27 mm to TMS and TDI, nothing over or under.
-* RSYNC and RDIN: about 60 mm inner each, beside each other for 8 mm at
-  0.25 mm, nothing over or under.  RDMGI: 43 mm inner, clear.
+* RSYNC and RDIN: rerouted onto the back in the 16:53 save (57 mm each
+  there, the rest on the front), beside each other for 8 mm at 0.27 mm.
+  RDMGI likewise, 42 mm on the back.  RSYNC is now on ball J19 and RDIN on
+  J20, both dedicated clock inputs.
 * `clk_osc`, the USB pairs, RDOUT and RIAKI are on the front.
 * `sd0_det` runs 36 mm directly over TDI.  It is a static line; debounce it
   in the logic.
@@ -127,8 +128,68 @@ front, over 0.099 mm of prepreg, for 13.6 mm of its 15 mm, with a net class
 the same day, with solder mask.  The figure is not from JLCPCB's own
 calculator; compare with it before ordering.
 
-Look again at the clocks and strobes above when the rest of the QBUS and the
-SDRAM are routed.
+Looked at again for the QBUS on 2026-12-31, after the bus side was finished
+(next section).  The SDRAM side is still to look at.
+
+== QBUS side of the FPGA
+
+Finished 2026-12-31 (board written 11:26, tidied by David and saved 11:51).  The escape routing and the
+tracks out of the bus drivers and level converters were already there; the
+46 nets between them were joined by a script, which also re-paired FPGA
+balls with signals so that each layer's escapes meet that layer's driver
+tracks in order.  The design rule check then shows nothing unrouted
+anywhere on the board, and the schematic and the board agree.
+
+* 32 balls carry a different bus signal than before.  The labels in
+  `qsic.kicad_sch` and the pin files in the Verilog repository follow.
+* 129 new track segments, all 0.127 mm wide, corners on the 0.2 mm grid.
+* Two new vias (0.4 / 0.25), each on the end of a driver-side track: RPOK
+  at (172.17, 100.95) and RSACK at (171.87, 102.25).  The script had put
+  three more on TIAKO, RHALT and TDAL12; in the 11:51 save David moved
+  those three driver-side tracks from the back to the second inner layer
+  instead, which needs no via, and straightened a number of corners.
+* 26 short end stubs were removed: the 0.1 to 0.3 mm jogs at track ends, and
+  the stubs off the five vias at x = 175 for RDAL0, TDAL18, TDAL19, RDAL19
+  and RDAL18, which are now reached on the second inner layer.  Removing
+  the jogs also cleared the two clearance errors that were on that layer.
+* No track comes within 0.25 mm of RSYNC, RDIN, RDMGI or RIAKI.  RIAKI
+  is on the front all the way.
+* Four pairs of bus lines lie one directly over the other on the two inner
+  layers for 15 to 20 mm (checked in the 11:51 save): TDMGO over RSACK,
+  RDAL14 over TDAL12, TDMR over RDAL18 and RBS7 over TDAL19.  None is a
+  clock or a strobe, so the stack-up rule above is not broken.  Moving one
+  of each pair sideways by 0.2 mm would take the coupling away if it is
+  ever wanted.
+* Place and route of the bus test with these pins: the longest path from a
+  bus pin to the address latch is 7.4 ns, against the 10 ns limit.
+* The files as they were before are `qsic.kicad_pcb-before-bus-routing` and
+  `qsic.kicad_sch-before-bus-routing`.  Delete them once the result has
+  been looked over.
+
+Still open here: one tiny dangling track end near the bus fingers, there
+since before this work: BDAL16 on the front at (228.11, 42.19).
+
+== Via sizes and the hole clearance rule
+
+From JLCPCB's capabilities page, read 2026-12-30, for multilayer boards: a
+via's pad must be at least 0.1 mm bigger than its hole (0.15 preferred); a
+via hole must be 0.2 mm or more from a track and from inner-layer copper;
+hole position is good to 0.075 mm; and any via with a 0.2 or 0.25 mm hole
+and a pad under 0.45 mm costs extra, which the board's 0.4 / 0.25 vias
+already are.
+
+The 0.4 / 0.25 via with the board's 0.127 mm clearance puts the hole
+0.202 mm from the nearest copper, which just meets the 0.2.  A 0.35 / 0.25
+via would not (0.177), and a 0.35 / 0.2 via would (0.202).
+
+The board's own rule for hole clearance was 0, so KiCad did not check this.
+It is 0.2 mm as of the 16:49 save on 2026-12-30, and nothing on the board
+breaks it.
+
+The other two constraints were set in the 16:53 save the same day: copper
+to board edge is 0.2 mm (JLCPCB's figure for a routed edge; the planes used
+to come within 0.076 mm) and the zones were refilled to it, and the minimum
+clearance is 0.1 mm, as a floor under the net classes' 0.127.
 
 == SD card clocks
 
