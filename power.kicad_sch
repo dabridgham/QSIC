@@ -25346,7 +25346,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "QSIC specific:Lattice_caBGA-381_17x17mm_Layout20x20_P0.8mm_Pad0.26mm"
+		(property "Footprint" "myMods:Lattice_caBGA-381_17x17mm_Layout20x20_P0.8mm_Pad0.26mm"
 			(at 318.77 91.44 0)
 			(hide yes)
 			(show_name no)

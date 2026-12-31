@@ -59605,7 +59605,7 @@
 			)
 		)
 	)
-	(footprint "QSIC specific:Lattice_caBGA-381_17x17mm_Layout20x20_P0.8mm_Pad0.26mm"
+	(footprint "myMods:Lattice_caBGA-381_17x17mm_Layout20x20_P0.8mm_Pad0.26mm"
 		(layer "F.Cu")
 		(uuid "8bca5cbf-4733-4a6c-a6e6-f7bf9b49f7cd")
 		(at 129.82 89)

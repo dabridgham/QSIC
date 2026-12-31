@@ -17325,7 +17325,7 @@
 				)
 			)
 		)
-		(property "Footprint" "QSIC specific:Lattice_caBGA-381_17x17mm_Layout20x20_P0.8mm_Pad0.26mm"
+		(property "Footprint" "myMods:Lattice_caBGA-381_17x17mm_Layout20x20_P0.8mm_Pad0.26mm"
 			(at 302.26 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -18621,7 +18621,7 @@
 				)
 			)
 		)
-		(property "Footprint" "QSIC specific:Lattice_caBGA-381_17x17mm_Layout20x20_P0.8mm_Pad0.26mm"
+		(property "Footprint" "myMods:Lattice_caBGA-381_17x17mm_Layout20x20_P0.8mm_Pad0.26mm"
 			(at 191.77 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -20534,7 +20534,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "QSIC specific:Lattice_caBGA-381_17x17mm_Layout20x20_P0.8mm_Pad0.26mm"
+		(property "Footprint" "myMods:Lattice_caBGA-381_17x17mm_Layout20x20_P0.8mm_Pad0.26mm"
 			(at 153.67 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -21964,7 +21964,7 @@
 				)
 			)
 		)
-		(property "Footprint" "QSIC specific:Lattice_caBGA-381_17x17mm_Layout20x20_P0.8mm_Pad0.26mm"
+		(property "Footprint" "myMods:Lattice_caBGA-381_17x17mm_Layout20x20_P0.8mm_Pad0.26mm"
 			(at 124.46 125.73 0)
 			(hide yes)
 			(show_name no)
@@ -24771,7 +24771,7 @@
 				)
 			)
 		)
-		(property "Footprint" "QSIC specific:Lattice_caBGA-381_17x17mm_Layout20x20_P0.8mm_Pad0.26mm"
+		(property "Footprint" "myMods:Lattice_caBGA-381_17x17mm_Layout20x20_P0.8mm_Pad0.26mm"
 			(at 269.24 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -26392,7 +26392,7 @@
 				)
 			)
 		)
-		(property "Footprint" "QSIC specific:Lattice_caBGA-381_17x17mm_Layout20x20_P0.8mm_Pad0.26mm"
+		(property "Footprint" "myMods:Lattice_caBGA-381_17x17mm_Layout20x20_P0.8mm_Pad0.26mm"
 			(at 334.01 107.95 0)
 			(hide yes)
 			(show_name no)
@@ -28681,7 +28681,7 @@
 				)
 			)
 		)
-		(property "Footprint" "QSIC specific:Lattice_caBGA-381_17x17mm_Layout20x20_P0.8mm_Pad0.26mm"
+		(property "Footprint" "myMods:Lattice_caBGA-381_17x17mm_Layout20x20_P0.8mm_Pad0.26mm"
 			(at 271.78 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -30111,7 +30111,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "QSIC specific:Lattice_caBGA-381_17x17mm_Layout20x20_P0.8mm_Pad0.26mm"
+		(property "Footprint" "myMods:Lattice_caBGA-381_17x17mm_Layout20x20_P0.8mm_Pad0.26mm"
 			(at 229.87 133.35 0)
 			(hide yes)
 			(show_name no)
