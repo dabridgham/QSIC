@@ -1824,7 +1824,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "myLib:74LVC2G04"
+		(symbol "myLib:74LVC2G34"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -1840,7 +1840,7 @@
 					)
 				)
 			)
-			(property "Value" "74LVC2G04"
+			(property "Value" "74LVC2G34"
 				(at 2.54 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1905,7 +1905,7 @@
 					)
 				)
 			)
-			(symbol "74LVC2G04_1_1"
+			(symbol "74LVC2G34_1_1"
 				(polyline
 					(pts
 						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
@@ -1936,7 +1936,7 @@
 						)
 					)
 				)
-				(pin output inverted
+				(pin output line
 					(at 7.62 0 180)
 					(length 3.81)
 					(name ""
@@ -1955,7 +1955,7 @@
 					)
 				)
 			)
-			(symbol "74LVC2G04_2_1"
+			(symbol "74LVC2G34_2_1"
 				(polyline
 					(pts
 						(xy -3.81 3.81) (xy -3.81 -3.81) (xy 3.81 0) (xy -3.81 3.81)
@@ -1986,7 +1986,7 @@
 						)
 					)
 				)
-				(pin output inverted
+				(pin output line
 					(at 7.62 0 180)
 					(length 3.81)
 					(name ""
@@ -2005,7 +2005,7 @@
 					)
 				)
 			)
-			(symbol "74LVC2G04_3_0"
+			(symbol "74LVC2G34_3_0"
 				(rectangle
 					(start -5.08 -5.08)
 					(end 5.08 5.08)
@@ -2018,7 +2018,7 @@
 					)
 				)
 			)
-			(symbol "74LVC2G04_3_1"
+			(symbol "74LVC2G34_3_1"
 				(pin power_in line
 					(at 0 -10.16 90)
 					(length 5.08)
@@ -13268,7 +13268,7 @@
 				)
 			)
 		)
-		(property "Description" "Res 330 0603"
+		(property "Description" ""
 			(at 214.63 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -13301,7 +13301,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07330RL"
+		(property "MPN" ""
 			(at 214.63 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -13410,7 +13410,7 @@
 				)
 			)
 		)
-		(property "Description" "Res 680 0603"
+		(property "Description" ""
 			(at 214.63 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -13629,7 +13629,7 @@
 				)
 			)
 		)
-		(property "Description" "Res 680 0603"
+		(property "Description" ""
 			(at 233.68 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -13771,7 +13771,7 @@
 				)
 			)
 		)
-		(property "Description" "Res 330 0603"
+		(property "Description" ""
 			(at 233.68 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -13804,7 +13804,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07330RL"
+		(property "MPN" ""
 			(at 233.68 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -13913,7 +13913,7 @@
 				)
 			)
 		)
-		(property "Description" "Res 330 0603"
+		(property "Description" ""
 			(at 240.03 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -13946,7 +13946,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07330RL"
+		(property "MPN" ""
 			(at 240.03 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -14620,7 +14620,7 @@
 				)
 			)
 		)
-		(property "Description" "Res 330 0603"
+		(property "Description" ""
 			(at 209.55 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -14653,7 +14653,7 @@
 				)
 			)
 		)
-		(property "MPN" "RC0603FR-07330RL"
+		(property "MPN" ""
 			(at 209.55 22.86 0)
 			(hide yes)
 			(show_name no)
@@ -14762,7 +14762,7 @@
 				)
 			)
 		)
-		(property "Description" "Res 680 0603"
+		(property "Description" ""
 			(at 209.55 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -15037,7 +15037,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 187.6552 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -15059,7 +15059,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap 100nF 0603"
+		(property "Description" ""
 			(at 186.69 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -15081,7 +15081,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KO8NNNC"
+		(property "MPN" ""
 			(at 186.69 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -15170,7 +15170,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 196.5452 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -15192,7 +15192,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap 100nF 0603"
+		(property "Description" ""
 			(at 195.58 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -15214,7 +15214,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KO8NNNC"
+		(property "MPN" ""
 			(at 195.58 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -15303,7 +15303,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 204.1652 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -15325,7 +15325,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap 100nF 0603"
+		(property "Description" ""
 			(at 203.2 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -15347,7 +15347,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KO8NNNC"
+		(property "MPN" ""
 			(at 203.2 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -15436,7 +15436,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 213.0552 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -15458,7 +15458,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap 100nF 0603"
+		(property "Description" ""
 			(at 212.09 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -15480,7 +15480,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KO8NNNC"
+		(property "MPN" ""
 			(at 212.09 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -15569,7 +15569,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 220.6752 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -15591,7 +15591,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap 100nF 0603"
+		(property "Description" ""
 			(at 219.71 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -15613,7 +15613,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KO8NNNC"
+		(property "MPN" ""
 			(at 219.71 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -15702,7 +15702,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 229.5652 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -15724,7 +15724,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap 100nF 0603"
+		(property "Description" ""
 			(at 228.6 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -15746,7 +15746,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KO8NNNC"
+		(property "MPN" ""
 			(at 228.6 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -15835,7 +15835,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 262.5852 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -15857,7 +15857,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap 100nF 0603"
+		(property "Description" ""
 			(at 261.62 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -15879,7 +15879,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KO8NNNC"
+		(property "MPN" ""
 			(at 261.62 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -18906,7 +18906,7 @@
 				)
 			)
 		)
-		(property "Description" "Res 680 0603"
+		(property "Description" ""
 			(at 240.03 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -19259,7 +19259,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 237.1852 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -19281,7 +19281,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap 100nF 0603"
+		(property "Description" ""
 			(at 236.22 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -19303,7 +19303,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KO8NNNC"
+		(property "MPN" ""
 			(at 236.22 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -19392,7 +19392,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 246.0752 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -19414,7 +19414,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap 100nF 0603"
+		(property "Description" ""
 			(at 245.11 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -19436,7 +19436,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KO8NNNC"
+		(property "MPN" ""
 			(at 245.11 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -19525,7 +19525,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 253.6952 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -19547,7 +19547,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap 100nF 0603"
+		(property "Description" ""
 			(at 252.73 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -19569,7 +19569,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KO8NNNC"
+		(property "MPN" ""
 			(at 252.73 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -19658,7 +19658,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 270.2052 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -19680,7 +19680,7 @@
 				)
 			)
 		)
-		(property "Description" "Cap 100nF 0603"
+		(property "Description" ""
 			(at 269.24 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -19702,7 +19702,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL10B104KO8NNNC"
+		(property "MPN" ""
 			(at 269.24 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -20075,7 +20075,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 49.53 74.93 0)
 		(unit 2)
 		(body_style 1)
@@ -20095,7 +20095,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 57.404 72.136 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20244,7 +20244,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 116.84 160.02 0)
 		(unit 2)
 		(body_style 1)
@@ -20264,7 +20264,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 124.714 157.226 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20413,7 +20413,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 394.97 196.85 0)
 		(unit 1)
 		(body_style 1)
@@ -20433,7 +20433,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 401.828 193.802 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20504,7 +20504,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 49.53 200.66 0)
 		(unit 2)
 		(body_style 1)
@@ -20524,7 +20524,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 56.642 197.866 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20595,7 +20595,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 49.53 33.02 0)
 		(unit 2)
 		(body_style 1)
@@ -20615,7 +20615,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 57.404 30.226 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20686,7 +20686,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 116.84 41.91 0)
 		(unit 1)
 		(body_style 1)
@@ -20706,7 +20706,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 123.698 38.862 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20777,7 +20777,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 49.53 24.13 0)
 		(unit 1)
 		(body_style 1)
@@ -20797,7 +20797,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 56.388 21.082 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20868,7 +20868,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 394.97 121.92 0)
 		(unit 1)
 		(body_style 1)
@@ -20888,7 +20888,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 401.828 118.872 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20959,7 +20959,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 49.53 177.8 0)
 		(unit 2)
 		(body_style 1)
@@ -20979,7 +20979,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 57.404 175.006 0)
 			(hide yes)
 			(show_name no)
@@ -21051,7 +21051,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 49.53 116.84 0)
 		(unit 2)
 		(body_style 1)
@@ -21071,7 +21071,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 57.404 114.046 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21142,7 +21142,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 394.97 97.79 0)
 		(unit 2)
 		(body_style 1)
@@ -21162,7 +21162,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 402.844 94.996 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21233,7 +21233,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 116.84 232.41 0)
 		(unit 1)
 		(body_style 1)
@@ -21253,7 +21253,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 123.698 229.362 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21324,7 +21324,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 394.97 80.01 0)
 		(unit 2)
 		(body_style 1)
@@ -21344,7 +21344,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 402.844 77.216 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21415,7 +21415,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 49.53 250.19 0)
 		(unit 1)
 		(body_style 1)
@@ -21435,7 +21435,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 56.388 247.142 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21506,7 +21506,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 49.53 151.13 0)
 		(unit 1)
 		(body_style 1)
@@ -21526,7 +21526,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 56.388 148.082 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21597,7 +21597,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 49.53 191.77 0)
 		(unit 1)
 		(body_style 1)
@@ -21617,7 +21617,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 56.388 188.722 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21688,7 +21688,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 394.97 205.74 0)
 		(unit 2)
 		(body_style 1)
@@ -21708,7 +21708,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 402.844 202.946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21779,7 +21779,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 327.66 139.7 0)
 		(unit 2)
 		(body_style 1)
@@ -21799,7 +21799,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 335.534 136.906 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21870,7 +21870,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 116.84 66.04 0)
 		(unit 1)
 		(body_style 1)
@@ -21890,7 +21890,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 123.698 62.992 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21961,7 +21961,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 116.84 116.84 0)
 		(unit 2)
 		(body_style 1)
@@ -21981,7 +21981,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 124.714 114.046 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22052,7 +22052,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 327.66 180.34 0)
 		(unit 2)
 		(body_style 1)
@@ -22072,7 +22072,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 335.534 177.546 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22143,7 +22143,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 394.97 88.9 0)
 		(unit 1)
 		(body_style 1)
@@ -22163,7 +22163,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 401.828 85.852 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22234,7 +22234,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 394.97 180.34 0)
 		(unit 1)
 		(body_style 1)
@@ -22254,7 +22254,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 401.828 177.292 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22325,7 +22325,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 327.66 48.26 0)
 		(unit 1)
 		(body_style 1)
@@ -22345,7 +22345,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 334.518 45.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22416,7 +22416,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 116.84 200.66 0)
 		(unit 2)
 		(body_style 1)
@@ -22436,7 +22436,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 124.714 197.866 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22507,7 +22507,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 116.84 107.95 0)
 		(unit 1)
 		(body_style 1)
@@ -22527,7 +22527,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 123.698 104.902 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22598,7 +22598,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 49.53 125.73 0)
 		(unit 1)
 		(body_style 1)
@@ -22618,7 +22618,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 56.388 122.682 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22689,7 +22689,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 327.66 57.15 0)
 		(unit 2)
 		(body_style 1)
@@ -22709,7 +22709,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 335.534 54.356 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22780,7 +22780,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 49.53 41.91 0)
 		(unit 1)
 		(body_style 1)
@@ -22800,7 +22800,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 56.388 38.862 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22871,7 +22871,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 116.84 191.77 0)
 		(unit 1)
 		(body_style 1)
@@ -22891,7 +22891,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 123.698 188.722 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -22962,7 +22962,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 116.84 83.82 0)
 		(unit 1)
 		(body_style 1)
@@ -22982,7 +22982,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 123.698 80.772 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23053,7 +23053,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 116.84 74.93 0)
 		(unit 2)
 		(body_style 1)
@@ -23073,7 +23073,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 124.714 72.136 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23144,7 +23144,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 327.66 88.9 0)
 		(unit 1)
 		(body_style 1)
@@ -23164,7 +23164,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 334.518 85.852 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23235,7 +23235,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 394.97 113.03 0)
 		(unit 2)
 		(body_style 1)
@@ -23255,7 +23255,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 402.844 110.236 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23326,7 +23326,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 116.84 125.73 0)
 		(unit 1)
 		(body_style 1)
@@ -23346,7 +23346,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 123.698 122.682 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23417,7 +23417,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 49.53 218.44 0)
 		(unit 2)
 		(body_style 1)
@@ -23437,7 +23437,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 57.404 215.646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23508,7 +23508,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 49.53 107.95 0)
 		(unit 1)
 		(body_style 1)
@@ -23528,7 +23528,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 56.388 104.902 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23599,7 +23599,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 116.84 92.71 0)
 		(unit 2)
 		(body_style 1)
@@ -23619,7 +23619,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 124.714 89.916 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23690,7 +23690,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 327.66 198.12 0)
 		(unit 1)
 		(body_style 1)
@@ -23710,7 +23710,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 334.518 195.072 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23781,7 +23781,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 327.66 71.12 0)
 		(unit 1)
 		(body_style 1)
@@ -23801,7 +23801,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 334.518 68.072 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23872,7 +23872,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 116.84 177.8 0)
 		(unit 2)
 		(body_style 1)
@@ -23892,7 +23892,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 124.714 175.006 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23963,7 +23963,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 116.84 134.62 0)
 		(unit 2)
 		(body_style 1)
@@ -23983,7 +23983,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 124.714 131.826 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24054,7 +24054,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 394.97 48.26 0)
 		(unit 1)
 		(body_style 1)
@@ -24074,7 +24074,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 401.828 45.212 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24145,7 +24145,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 116.84 259.08 0)
 		(unit 2)
 		(body_style 1)
@@ -24165,7 +24165,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 124.714 256.286 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24236,7 +24236,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 49.53 168.91 0)
 		(unit 1)
 		(body_style 1)
@@ -24256,7 +24256,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 56.388 165.862 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24327,7 +24327,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 327.66 130.81 0)
 		(unit 1)
 		(body_style 1)
@@ -24347,7 +24347,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 334.518 127.762 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24418,7 +24418,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 116.84 24.13 0)
 		(unit 1)
 		(body_style 1)
@@ -24438,7 +24438,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 123.698 21.082 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24509,7 +24509,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 116.84 218.44 0)
 		(unit 2)
 		(body_style 1)
@@ -24529,7 +24529,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 124.714 215.646 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24600,7 +24600,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 116.84 250.19 0)
 		(unit 1)
 		(body_style 1)
@@ -24620,7 +24620,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 123.698 247.142 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24773,7 +24773,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 394.97 223.52 0)
 		(unit 1)
 		(body_style 1)
@@ -24793,7 +24793,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 401.828 220.472 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24864,7 +24864,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 116.84 241.3 0)
 		(unit 2)
 		(body_style 1)
@@ -24884,7 +24884,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 124.714 238.506 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24955,7 +24955,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 49.53 241.3 0)
 		(unit 2)
 		(body_style 1)
@@ -24975,7 +24975,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 56.642 238.506 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25046,7 +25046,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 49.53 83.82 0)
 		(unit 1)
 		(body_style 1)
@@ -25066,7 +25066,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 56.388 80.772 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25137,7 +25137,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 116.84 168.91 0)
 		(unit 1)
 		(body_style 1)
@@ -25157,7 +25157,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 123.698 165.862 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25228,7 +25228,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 116.84 33.02 0)
 		(unit 2)
 		(body_style 1)
@@ -25248,7 +25248,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 124.714 30.226 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25319,7 +25319,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 49.53 232.41 0)
 		(unit 1)
 		(body_style 1)
@@ -25339,7 +25339,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 56.388 229.362 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25410,7 +25410,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 49.53 92.71 0)
 		(unit 2)
 		(body_style 1)
@@ -25430,7 +25430,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 57.404 89.916 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25501,7 +25501,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 116.84 209.55 0)
 		(unit 1)
 		(body_style 1)
@@ -25521,7 +25521,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 123.698 206.502 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25592,7 +25592,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 327.66 171.45 0)
 		(unit 1)
 		(body_style 1)
@@ -25612,7 +25612,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 334.518 168.402 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25765,7 +25765,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 394.97 57.15 0)
 		(unit 2)
 		(body_style 1)
@@ -25785,7 +25785,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 402.844 54.356 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25856,7 +25856,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 49.53 66.04 0)
 		(unit 1)
 		(body_style 1)
@@ -25876,7 +25876,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 56.388 62.992 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26029,7 +26029,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 394.97 130.81 0)
 		(unit 2)
 		(body_style 1)
@@ -26049,7 +26049,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 402.844 128.016 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26120,7 +26120,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 327.66 80.01 0)
 		(unit 2)
 		(body_style 1)
@@ -26140,7 +26140,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 335.534 77.216 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26211,7 +26211,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 327.66 39.37 0)
 		(unit 2)
 		(body_style 1)
@@ -26231,7 +26231,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 335.534 36.576 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26302,7 +26302,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 394.97 39.37 0)
 		(unit 2)
 		(body_style 1)
@@ -26322,7 +26322,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 402.844 36.576 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26393,7 +26393,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 327.66 153.67 0)
 		(unit 1)
 		(body_style 1)
@@ -26413,7 +26413,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 334.518 150.622 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26484,7 +26484,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 49.53 50.8 0)
 		(unit 2)
 		(body_style 1)
@@ -26504,7 +26504,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 57.404 48.006 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26575,7 +26575,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 49.53 160.02 0)
 		(unit 2)
 		(body_style 1)
@@ -26595,7 +26595,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 57.404 157.226 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26666,7 +26666,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 49.53 209.55 0)
 		(unit 1)
 		(body_style 1)
@@ -26686,7 +26686,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 56.388 206.502 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26757,7 +26757,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 394.97 162.56 0)
 		(unit 2)
 		(body_style 1)
@@ -26777,7 +26777,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 402.844 159.766 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26848,7 +26848,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 394.97 71.12 0)
 		(unit 1)
 		(body_style 1)
@@ -26868,7 +26868,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 401.828 68.072 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26939,7 +26939,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 327.66 30.48 0)
 		(unit 1)
 		(body_style 1)
@@ -26959,7 +26959,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 334.518 27.432 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27106,7 +27106,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 394.97 30.48 0)
 		(unit 1)
 		(body_style 1)
@@ -27126,7 +27126,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 401.828 27.432 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27197,7 +27197,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 49.53 259.08 0)
 		(unit 2)
 		(body_style 1)
@@ -27217,7 +27217,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 57.404 256.286 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27288,7 +27288,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 49.53 134.62 0)
 		(unit 2)
 		(body_style 1)
@@ -27308,7 +27308,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 57.404 131.826 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27379,7 +27379,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 327.66 97.79 0)
 		(unit 2)
 		(body_style 1)
@@ -27399,7 +27399,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 335.534 92.456 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27470,7 +27470,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 394.97 153.67 0)
 		(unit 1)
 		(body_style 1)
@@ -27490,7 +27490,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 401.828 150.622 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27639,7 +27639,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 327.66 189.23 0)
 		(unit 2)
 		(body_style 1)
@@ -27659,7 +27659,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 335.534 186.436 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27730,7 +27730,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 394.97 214.63 0)
 		(unit 2)
 		(body_style 1)
@@ -27750,7 +27750,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 402.844 211.836 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27903,7 +27903,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 116.84 151.13 0)
 		(unit 1)
 		(body_style 1)
@@ -27923,7 +27923,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 123.698 148.082 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -27994,7 +27994,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 327.66 162.56 0)
 		(unit 2)
 		(body_style 1)
@@ -28014,7 +28014,7 @@
 				)
 			)
 		)
-		(property "Value" "74HCT2G04"
+		(property "Value" "74HCT2G34"
 			(at 335.534 159.766 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28085,7 +28085,7 @@
 		)
 	)
 	(symbol
-		(lib_id "myLib:74LVC2G04")
+		(lib_id "myLib:74LVC2G34")
 		(at 116.84 50.8 0)
 		(unit 2)
 		(body_style 1)
@@ -28105,7 +28105,7 @@
 				)
 			)
 		)
-		(property "Value" "74LVC2G04"
+		(property "Value" "74LVC2G34"
 			(at 124.714 48.006 0)
 			(show_name no)
 			(do_not_autoplace no)
