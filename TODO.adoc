@@ -98,18 +98,26 @@ Rules that follow for the routing still to do:
 
 As routed in the 08:58 save on 2026-12-30:
 
-* `sdram_clk`: 40 mm on the first inner layer, nothing beside it, 11 mm
-  directly over `sdram_cke` (which does not move in normal running).  Fine.
+* `sdram_clk`: 40 mm on the first inner layer, nothing beside it.  It was
+  directly over `sdram_cke` (which does not move in normal running) for 11
+  to 15 mm; in the 15:20 save on 2026-12-31 David moved `sdram_cke` 0.2 mm
+  to the side, so nothing is directly under the clock now.  Fine.
 * `sd1_clk`: 70 mm inner, 0.26 mm or more to its neighbours, nothing over or
-  under.  `sd0_clk` is all on the front.
-* TCK: 77 mm inner, 0.27 mm to TMS and TDI, nothing over or under.
+  under.  `sd0_clk` is all on the front; its long run moved from y = 87.0
+  to y = 86.4 in the 15:20 save on 2026-12-31, still with nothing but
+  ground within 0.25 mm.
+* TCK: 77 mm on the second inner layer, 0.47 mm or more to TDI and TMS,
+  nothing over or under (15:24 save on 2026-12-31; see `sd0_det` below).
 * RSYNC and RDIN: rerouted onto the back in the 16:53 save (57 mm each
   there, the rest on the front), beside each other for 8 mm at 0.27 mm.
   RDMGI likewise, 42 mm on the back.  RSYNC is now on ball J19 and RDIN on
   J20, both dedicated clock inputs.
 * `clk_osc`, the USB pairs, RDOUT and RIAKI are on the front.
-* `sd0_det` runs 36 mm directly over TDI.  It is a static line; debounce it
-  in the logic.
+* `sd0_det` ran 36 mm directly over TDI, and then, after the 11:51 save on
+  2026-12-31, directly over TCK.  In the 15:24 save David moved `sd0_det`
+  to y = 86.8 and TCK to y = 87.2, so the two are 0.4 mm apart sideways
+  for 37 mm and `sd0_det` is 0.6 mm from TDI.  Nothing lies directly over
+  or under TCK now.  `sd0_det` is a static line; debounce it in the logic.
 
 Added in the 15:04 save on 2026-12-30: the serial port, the four switches,
 the four LEDs and the indicator panel lines.  TXD and RXD run side by side
@@ -133,7 +141,7 @@ Looked at again for the QBUS on 2026-12-31, after the bus side was finished
 
 == QBUS side of the FPGA
 
-Finished 2026-12-31 (board written 11:26, tidied by David and saved 11:51).  The escape routing and the
+Finished 2026-12-31 (board written 11:26, tidied by David and saved 11:51 and 15:12).  The escape routing and the
 tracks out of the bus drivers and level converters were already there; the
 46 nets between them were joined by a script, which also re-paired FPGA
 balls with signals so that each layer's escapes meet that layer's driver
@@ -154,20 +162,73 @@ anywhere on the board, and the schematic and the board agree.
   the jogs also cleared the two clearance errors that were on that layer.
 * No track comes within 0.25 mm of RSYNC, RDIN, RDMGI or RIAKI.  RIAKI
   is on the front all the way.
-* Four pairs of bus lines lie one directly over the other on the two inner
-  layers for 15 to 20 mm (checked in the 11:51 save): TDMGO over RSACK,
-  RDAL14 over TDAL12, TDMR over RDAL18 and RBS7 over TDAL19.  None is a
-  clock or a strobe, so the stack-up rule above is not broken.  Moving one
-  of each pair sideways by 0.2 mm would take the coupling away if it is
-  ever wanted.
+* In the 11:51 save four pairs of bus lines lay one directly over the
+  other on the two inner layers for 15 to 20 mm: TDMGO over RSACK, RDAL14
+  over TDAL12, TDMR over RDAL18 and RBS7 over TDAL19.  David moved one
+  track of each pair in the 15:12 save.  RDAL14 is now clear of everything.
+  The other three are 0.2 mm to the side, which on these layers is not
+  clear: a field calculation for this stack-up gives a coupling
+  coefficient of 0.57 for one track directly over another, 0.41 at 0.2 mm
+  to the side, 0.24 at 0.4 mm, and 0.34 to each when a track lies halfway
+  between two on the other layer, as RBS7 and TDMR now do.  The estimated
+  glitch is about 0.15 V from one neighbour and 0.3 V if both switch
+  together (1 ns edges), against input thresholds of 0.8 V and 2.0 V.
+  None of these is a clock or a strobe.  Left as it is.
+* The longest remaining stretch of one bus line directly over another is
+  9 mm, RINIT over RIRQ7, as it was when the script finished.
 * Place and route of the bus test with these pins: the longest path from a
   bus pin to the address latch is 7.4 ns, against the 10 ns limit.
 * The files as they were before are `qsic.kicad_pcb-before-bus-routing` and
   `qsic.kicad_sch-before-bus-routing`.  Delete them once the result has
   been looked over.
 
-Still open here: one tiny dangling track end near the bus fingers, there
-since before this work: BDAL16 on the front at (228.11, 42.19).
+The dangling track ends near the bus fingers (BDAL16 and BBS7) were both
+removed by David, the last in the 15:12 save.  The design rule check has no
+dangling-track warnings left.
+
+== LEDs and their resistors
+
+Settled 2026-12-31 (schematic and board saved 15:37).  The six LEDs (D101
+on DONE, D201 to D204 on the FPGA, D209 on the FT2232) had carried two part
+numbers that did not agree: Lite-On LTST-C190KGKT, a yellow-green 0603, as
+the manufacturer's part, and JLCPCB C2297, which is an emerald green LED in
+an 0805 package.  All six are now JLCPCB C12624, Hubei KENTO KT-0603G: the
+emerald LED in the 0603 package, an extended part.
+
+From the KT-0603G data sheet (read 2026-12-31): forward voltage 2.6 to
+3.1 V and 210 to 430 mcd, both at 5 mA; the typical curve has 2.38 V at
+1 mA.  With 1k from 3.3 V that is about 0.4 to 0.9 mA and, by estimate from
+the intensity curve, 25 to 95 mcd, which is plenty.  So the 1k resistors
+(R117, R201 to R204, R214) stay; 2.2k if they prove glaring.  The DONE pin
+sinks about 1.2 to 1.6 mA with its 4.7k pull-up.
+
+In the 15:42 and 15:49 saves the Lite-On manufacturer field was emptied on
+all six and D101's silkscreen text became "Not Loaded", since it is lit
+while the FPGA is *not* configured.
+
+Still open:
+
+* Stock of C12624 at JLCPCB was not checked.
+* The LED labels in the schematic are `led[0]` Fault, `led[1]` SD1,
+  `led[2]` SD0, `led[3]` RUN.  The logic must follow that order.
+
+== Regulators moved toward the FPGA
+
+In the 15:49 save on 2026-12-31 the three regulators (U301, U302, U304)
+and their parts moved 9 mm toward the FPGA as a group, so their outputs
+are about 29 mm from its bottom row instead of 38 mm.  The USB power
+switch U203 and its parts moved 7.3 mm the same way.  Checked then:
+
+* Design rule check clean, saved and refilled: nothing unrouted, the
+  schematic and the board agree.
+* The parts kept their places relative to each regulator, and the feedback
+  and power-good tracks are the same lengths as before.
+* The 5 V area on the fourth inner layer grew to follow: its edge is now
+  at y = 130.8 instead of 140, from x = 49.6 to 151.2.  No signal track on
+  the back or the second inner layer crosses that edge.
+* No signal track on any layer is within 4 mm of a regulator.
+* Seven bus tracks on the front were shifted to make room, lengths
+  unchanged, none of them a strobe.
 
 == Via sizes and the hole clearance rule
 
