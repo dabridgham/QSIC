@@ -230,6 +230,66 @@ switch U203 and its parts moved 7.3 mm the same way.  Checked then:
 * Seven bus tracks on the front were shifted to make room, lengths
   unchanged, none of them a strobe.
 
+== Parts for assembly
+
+On 2026-12-31 the `JLCPCB Part` and `MPN` fields were filled by script for
+226 of the 259 parts, in the four schematic sheets and on the board's
+footprints alike (the Fabrication Toolkit reads the board).  Every number
+was looked up in JLCPCB's parts search that day; value, package, library
+class and stock were read from the listing.  Basic parts were taken wherever
+one exists.  The bill of materials had 53 lines then: 20 basic, 2 preferred
+extended, 28 extended, 3 with no JLCPCB part.
+
+Still to settle before boards are ordered:
+
+* U31, the FPGA, has no part.  JLCPCB listed no LFE5U-45F or LFE5U-85F in
+  the 381-ball package with stock.  It has to be ordered in through them or
+  supplied.  The value also still says 85F-8, and the builds use 45F at
+  speed 6: pick the one to buy.
+* Done in the 17:08 save on 2026-12-31: U2 is AM26LV31ESDREP, C2671480
+  (stock 995 that day), in SOIC-16.  TI's data sheet for the AM26LV31E-EP
+  (SLLS947, read that day) gives it only in the 16-pin D package, with
+  15 kV on the driver outputs, 3.0 to 3.6 V supply and -55 to 105 degrees.
+  Its pin table agrees with the board pin for pin, both enables tied on.
+* P201 is now BOOMELE C9140 (stock 27996).  Its footprint is unchanged and
+  has not been compared with the part: David will check it when he
+  verifies placement with JLCPCB.
+* C221, 150 µF (C178603, Panasonic): stock 15.  Lelon C249984 and Nippon
+  Chemi-Con C962162 are the same size with thousands in stock.
+* Thin stock: U202 93LC46BT-I/ST 136, S201 A6S-4101-H 374.
+* Done in the 16:54 save: U37 and U39 read W9825G6KH-6; the ten pull-ups
+  are 51k (C25794, basic); C229's stale description is gone.
+* C215 and C216, "8pF", got 8.2 pF (C1685, preferred extended), which is
+  what their old part number already was.  The crystal (ABM10-167, C1985295)
+  wants an 8 pF load.  Each side has the 8.2 pF, about 1.7 pF of track and
+  pads by estimate (5.6 and 6.4 mm of 0.254 mm track on the front), and
+  the FT2232H's pin, which was not looked up; with 3 to 5 pF for the pin
+  the load comes to about 7 to 8 pF.  Good as it is.
+  The FT2232H data sheet (`docs/DS_FT2232H.pdf` beside the Verilog,
+  section 6.3) asks for a 12 MHz crystal within 30 parts per million and
+  says to choose the capacitors by the crystal maker's figures; its own
+  example has 27 pF.  It gives no limit on series resistance and no pin
+  capacitance.  The crystal is 10 ppm at 25 degrees and 30 ppm more over
+  -40 to +85, so on paper it meets the figure near room temperature and
+  not at the extremes; USB itself allows 500 ppm at high speed.  By
+  estimate this crystal with its 8 pF load needs about half the oscillator
+  gain that FTDI's example with a typical 18 pF crystal does, so starting
+  should not be a worry.  Pads 2 and 4 of Y201 were grounded in the 16:54
+  save.
+* The five 22 µF capacitors are in 0402 (C105226, 6.3 V X5R).  That size
+  loses much of its capacitance with voltage on it: check what is left at
+  3.3 V against what the TPS82085 needs on its output.
+* The eleven DS8641 have no part: they are out of production and David
+  fits them from his own stock.  RN401 to RN404 are optional bus
+  termination, a Bourns network he has never found for sale; small plug-in
+  boards of his own design take their place when wanted.  Neither needs a
+  JLCPCB part.
+* U301, U302 and U304 are TPS82085SILR rather than the SILT named before:
+  the same device, the two endings being TI's large and small reel.
+* Extended parts that a change of value would make basic: 27 ohm (R3, R4),
+  4.7 ohm (R218, R226) and the regulator feedback resistors.
+* Recheck stock just before ordering; all of it was read on one day.
+
 == Via sizes and the hole clearance rule
 
 From JLCPCB's capabilities page, read 2026-12-30, for multilayer boards: a
