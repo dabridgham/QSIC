@@ -6,8 +6,8 @@
 	(paper "B")
 	(title_block
 		(title "QSIC - QBUS Storage & I/O Card")
-		(date "2025-04-12")
-		(rev "0.4")
+		(date "2027-01-01")
+		(rev "0.6")
 		(company "Vintage Computer Enterprises")
 		(comment 3 "Clock Pins (in I/O bank): F2, G2, G3, H2")
 		(comment 4 "Clocks: RSYNC RDOUT RDMGI RDIN usb0_clk60 clk_osc")

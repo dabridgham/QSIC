@@ -6,8 +6,8 @@
 	(paper "B")
 	(title_block
 		(title "QSIC - QBUS Storage & I/O Card")
-		(date "2025-04-12")
-		(rev "0.4")
+		(date "2027-01-01")
+		(rev "0.6")
 		(company "Vintage Computer Enterprises")
 	)
 	(lib_symbols
@@ -14642,7 +14642,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 82.55 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -14686,7 +14686,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05A226MQ5QUNC"
+		(property "MPN" "CL21A226MAQNNNE"
 			(at 82.55 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -14697,7 +14697,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" "C105226"
+		(property "JLCPCB Part" "C45783"
 			(at 82.55 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -14910,7 +14910,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 82.55 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -14954,7 +14954,7 @@
 				)
 			)
 		)
-		(property "MPN" "CL05A226MQ5QUNC"
+		(property "MPN" "CL21A226MAQNNNE"
 			(at 82.55 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -14965,7 +14965,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" "C105226"
+		(property "JLCPCB Part" "C45783"
 			(at 82.55 220.98 0)
 			(hide yes)
 			(show_name no)
