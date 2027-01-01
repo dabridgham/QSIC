@@ -178,9 +178,6 @@ anywhere on the board, and the schematic and the board agree.
   9 mm, RINIT over RIRQ7, as it was when the script finished.
 * Place and route of the bus test with these pins: the longest path from a
   bus pin to the address latch is 7.4 ns, against the 10 ns limit.
-* The files as they were before are `qsic.kicad_pcb-before-bus-routing` and
-  `qsic.kicad_sch-before-bus-routing`.  Delete them once the result has
-  been looked over.
 
 The dangling track ends near the bus fingers (BDAL16 and BBS7) were both
 removed by David, the last in the 15:12 save.  The design rule check has no
@@ -208,7 +205,7 @@ while the FPGA is *not* configured.
 
 Still open:
 
-* Stock of C12624 at JLCPCB was not checked.
+* Stock of C12624 at JLCPCB: 245,027 when read on 2026-12-31.
 * The LED labels in the schematic are `led[0]` Fault, `led[1]` SD1,
   `led[2]` SD0, `led[3]` RUN.  The logic must follow that order.
 
@@ -245,7 +242,9 @@ Still to settle before boards are ordered:
 * U31, the FPGA, has no part.  JLCPCB listed no LFE5U-45F or LFE5U-85F in
   the 381-ball package with stock.  It has to be ordered in through them or
   supplied.  The value also still says 85F-8, and the builds use 45F at
-  speed 6: pick the one to buy.
+  speed 6: pick the one to buy.  The board takes either: the two balls only
+  the 85F has as I/O (K16, K17) are unconnected.  It does not take the 25F,
+  which lacks six balls the board uses.
 * Done in the 17:08 save on 2026-12-31: U2 is AM26LV31ESDREP, C2671480
   (stock 995 that day), in SOIC-16.  TI's data sheet for the AM26LV31E-EP
   (SLLS947, read that day) gives it only in the 16-pin D package, with
@@ -276,9 +275,23 @@ Still to settle before boards are ordered:
   gain that FTDI's example with a typical 18 pF crystal does, so starting
   should not be a worry.  Pads 2 and 4 of Y201 were grounded in the 16:54
   save.
-* The five 22 µF capacitors are in 0402 (C105226, 6.3 V X5R).  That size
-  loses much of its capacitance with voltage on it: check what is left at
-  3.3 V against what the TPS82085 needs on its output.
+* Done in the 08:26 save on 2027-01-01: the five 22 µF capacitors (C218,
+  C226, C301, C305, C309) and the three regulator input capacitors (C302,
+  C306, C310, which were 10 µF in 0603) are all the one part in 0805:
+  C45783, Samsung CL21A226MAQNNNE, 22 µF 25 V X5R, basic, stock 3.9 million
+  on 2026-12-31.  The extended 0402 part C105226 and the 0603 part C96446
+  are gone from the bill of materials.  David chose larger parts rather
+  than work out what the small ones keep.  The TPS82085 data sheet
+  (SLVSCN4D, section 8.2.1.2.2, read 2026-12-31) asks for 22 µF on the
+  output and 10 µF or more on the input, and says to make sure of at least
+  8 µF effective on the output and 5 µF on the input once the loss with
+  voltage is counted; its own parts list has 22 µF in 0805.  What the
+  Samsung part keeps at 5 V was not looked up.
+  At the SD sockets C218 and C226 were turned to lie flat and R218 and R226
+  moved 3 mm to the right to make room; the card supply still runs through
+  the capacitor's pad on its way from the resistor to the socket.
+  The `MPN` field is empty on all eight; the order goes by the JLCPCB
+  number, so that is only tidiness.
 * The eleven DS8641 have no part: they are out of production and David
   fits them from his own stock.  RN401 to RN404 are optional bus
   termination, a Bourns network he has never found for sale; small plug-in
@@ -320,3 +333,54 @@ resistor only damps the line when it sits at the FPGA end, and there is no
 room for one there, so the damping comes from the output itself: give both
 clocks a low drive strength and a slow slew rate in the pin file.  Look at
 the clock at the card with a scope at first power-up.
+
+== Before the order
+
+Gathered 2026-12-31, when the parts were set and the files were about to go
+to JLCPCB for a first look at placement and cost.
+
+Facts about the board that the order form asks for:
+
+* Outline 214.12 by 131.75 mm, six layers, 1.6 mm.
+* Every fitted part is on the front.  The only footprints on the back are
+  seven capacitors (C501 to C503, C507, C521, C522, C531), all marked not
+  fitted.  So assembly is one side only.
+* Twelve fitted parts are through-hole.
+* The edge fingers want the gold finger option, which at JLCPCB goes with
+  the ENIG finish, and the bevel.  The ground and power planes stop at
+  x = 243.0 and 242.6, about 4 mm short of the finger edge at 247.14, so
+  the bevel will not reach them.  No track or via lies beyond x = 243.5.
+
+Still to do on the board before the real order:
+
+* Renumber the parts by position, as David intends, before the final
+  fabrication files are made: it changes the silkscreen, the bill of
+  materials and the placement file together.
+* Silkscreen: the rule check has 8 warnings of silkscreen near the board
+  edge, 15 of silkscreen overlapping silkscreen and 51 of silkscreen over
+  copper.  The maker clips silkscreen off pads, so look at which labels
+  would be lost.
+* Done 2026-12-31: the SDRAM side.  The clock is the only edge that
+  matters there.  `sdram_clk` runs 39.5 mm on the first inner signal layer
+  in one line from the FPGA past U39 to U37, with a 1.4 mm stub at U39.
+  Nothing is within 0.4 mm beside it.  On the other inner layer
+  `sdram_cke` lies 0.2 mm to the side for 15 mm (it does not move in
+  normal running) and `sdram_dqmh` crosses under it.  All other SDRAM
+  lines are 9 to 45 mm, a spread of about 0.25 ns, against a 50 ns clock.
+  One thing for the pin file: like the SD clocks, `sdram_clk` has no
+  series resistor, and it has the default drive and slew.  Giving it the
+  low drive and slow slew would be the same remedy; not yet done.
+* Done on 2027-01-01: the 22 µF capacitors are larger parts (see Parts
+  for assembly).
+* Compare the 90 ohm USB pair with JLCPCB's own calculator.
+
+Still to do in the logic, because it could send a signal to another ball:
+
+* The real top level has not been through place and route with the pin
+  file: `make ecp5` still has the old ULPI ports.
+* Done 2026-12-31 in its place, as a check of the pins alone: a test
+  design with a port on every one of the 165 pins in the pin file (the
+  flash and reboot pins included) places and routes on the 45F and on the
+  85F with no warning, the clock on the global network.  The SDRAM memory
+  test also places and routes on the present pins (109 MHz possible).
+  All 165 balls carry the same signal on the board as in the pin file.
